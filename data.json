@@ -1,0 +1,5 @@
+[
+  { "desc": "Salary", "amount": 50000 },
+  { "desc": "Food", "amount": -200 },
+  { "desc": "Transport", "amount": -100 }
+]

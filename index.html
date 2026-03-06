@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartExpense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>SmartExpense Dashboard</h1>
+
+  <div class="balance">
+    Balance: ₹<span id="balance">0</span>
+  </div>
+
+  <h3>Add Expense</h3>
+
+  <input type="text" id="desc" placeholder="Description">
+  <input type="number" id="amount" placeholder="Amount">
+
+  <button onclick="addTransaction()">Add</button>
+
+  <h3>Transactions</h3>
+
+  <ul id="list"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
